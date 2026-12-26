@@ -6,65 +6,77 @@ I am passionate about becoming a full-stack developer, driven to build systems t
 
 ### 💻 Languages
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" title="C#" height="36">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" title="PHP" height="36">
-  <img src="https://custom-icon-badges.demolab.com/badge/SQL-CC2927?style=for-the-badge&logo=database&logoColor=white" alt="SQL" title="SQL (T-SQL / MySQL)" height="36">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" title="JavaScript" height="36">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" title="TypeScript" height="36">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" title="HTML5" height="36">
-  <img src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" title="CSS3" height="36">
-</p>
+<table>
+  <tr>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" title="C#"><br><sub><b>C#</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/php/php-original.svg" width="48" height="48" alt="PHP" title="PHP"><br><sub><b>PHP</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azuresqldatabase/azuresqldatabase-original.svg" width="48" height="48" alt="SQL" title="SQL (T-SQL / MySQL)"><br><sub><b>SQL</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" title="JavaScript"><br><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" title="TypeScript"><br><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" title="HTML5"><br><sub><b>HTML5</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" title="CSS3"><br><sub><b>CSS3</b></sub></td>
+  </tr>
+</table>
 
 ### ⚙️ Backend
 
-<p>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" title=".NET" height="36">
-  <img src="https://img.shields.io/badge/ASP.NET_Core_Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core Web API" title="ASP.NET Core Web API" height="36">
-  <img src="https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET MVC" title="ASP.NET MVC" height="36">
-  <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core" title="Entity Framework Core (ORM)" height="36">
-  <img src="https://img.shields.io/badge/Dapper_ORM-004880?style=for-the-badge&logo=nuget&logoColor=white" alt="Dapper ORM" title="Dapper ORM" height="36">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" title="Laravel" height="36">
-  <img src="https://img.shields.io/badge/Eloquent_ORM-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Eloquent ORM" title="Eloquent ORM" height="36">
-  <img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge&logo=json&logoColor=white" alt="REST API" title="REST API design" height="36">
-  <img src="https://img.shields.io/badge/JWT_Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT Authentication" title="JWT Authentication" height="36">
-</p>
+<table>
+  <tr>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/dot-net/dot-net-original.svg" width="48" height="48" alt=".NET" title=".NET"><br><sub><b>.NET</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/dotnetcore/dotnetcore-original.svg" width="48" height="48" alt="ASP.NET Core" title="ASP.NET Core Web API"><br><sub><b>ASP.NET Core</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/dot-net/dot-net-original.svg" width="48" height="48" alt="ASP.NET MVC" title="ASP.NET MVC"><br><sub><b>ASP.NET MVC</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/entityframeworkcore/entityframeworkcore-original.svg" width="48" height="48" alt="EF Core" title="Entity Framework Core"><br><sub><b>EF Core</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/nuget/nuget-original.svg" width="48" height="48" alt="Dapper" title="Dapper ORM"><br><sub><b>Dapper</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/laravel/laravel-original.svg" width="48" height="48" alt="Laravel" title="Laravel"><br><sub><b>Laravel</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/laravel/laravel-original.svg" width="48" height="48" alt="Eloquent" title="Eloquent ORM"><br><sub><b>Eloquent</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/json/json-original.svg" width="48" height="48" alt="REST API" title="REST API design"><br><sub><b>REST API</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/jwt/jwt-original.svg" width="48" height="48" alt="JWT" title="JWT Authentication"><br><sub><b>JWT</b></sub></td>
+  </tr>
+</table>
 
 ### 🎨 Frontend
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" title="React" height="36">
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" title="Vue.js" height="36">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" title="Tailwind CSS" height="36">
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" title="Bootstrap" height="36">
-  <img src="https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Blade" title="Laravel Blade templating" height="36">
-</p>
+<table>
+  <tr>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/react/react-original.svg" width="48" height="48" alt="React" title="React"><br><sub><b>React</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/vuejs/vuejs-original.svg" width="48" height="48" alt="Vue.js" title="Vue.js"><br><sub><b>Vue.js</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS"><br><sub><b>Tailwind CSS</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/bootstrap/bootstrap-original.svg" width="48" height="48" alt="Bootstrap" title="Bootstrap"><br><sub><b>Bootstrap</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/laravel/laravel-original.svg" width="48" height="48" alt="Blade" title="Laravel Blade templating"><br><sub><b>Blade</b></sub></td>
+  </tr>
+</table>
 
 ### 📱 Mobile & Desktop
 
-<p>
-  <img src="https://img.shields.io/badge/.NET_MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET MAUI" title=".NET MAUI" height="36">
-  <img src="https://img.shields.io/badge/WinForms-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="WinForms" title="Windows Forms" height="36">
-</p>
+<table>
+  <tr>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/dot-net/dot-net-original.svg" width="48" height="48" alt=".NET MAUI" title=".NET MAUI"><br><sub><b>.NET MAUI</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/windows11/windows11-original.svg" width="48" height="48" alt="WinForms" title="Windows Forms"><br><sub><b>WinForms</b></sub></td>
+  </tr>
+</table>
 
 ### 🗄️ Databases
 
-<p>
-  <img src="https://custom-icon-badges.demolab.com/badge/SQL_Server-CC2927?style=for-the-badge&logo=mssqlserver-white&logoColor=white" alt="SQL Server" title="Microsoft SQL Server" height="36">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" title="MySQL" height="36">
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" title="SQLite" height="36">
-</p>
+<table>
+  <tr>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="SQL Server" title="Microsoft SQL Server"><br><sub><b>SQL Server</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/mysql/mysql-original.svg#gh-light-mode-only" width="48" height="48" alt="MySQL" title="MySQL"><img src="https://cdn.simpleicons.org/mysql/5BA3E0#gh-dark-mode-only" width="48" height="48" alt="MySQL" title="MySQL"><br><sub><b>MySQL</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/sqlite/sqlite-original.svg" width="48" height="48" alt="SQLite" title="SQLite"><br><sub><b>SQLite</b></sub></td>
+  </tr>
+</table>
 
 ### 🧰 Tools
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" title="Git" height="36">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" title="GitHub" height="36">
-  <img src="https://custom-icon-badges.demolab.com/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio" title="Visual Studio" height="36">
-  <img src="https://custom-icon-badges.demolab.com/badge/VS_Code-0078D7?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" title="Visual Studio Code" height="36">
-  <img src="https://custom-icon-badges.demolab.com/badge/SSMS-CC2927?style=for-the-badge&logo=mssqlserver-white&logoColor=white" alt="SSMS" title="SQL Server Management Studio" height="36">
-  <img src="https://img.shields.io/badge/DB_Browser-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="DB Browser" title="DB Browser for SQLite" height="36">
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" title="XAMPP" height="36">
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" title="Swagger" height="36">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" title="Claude (AI-assisted development)" height="36">
-</p>
+<table>
+  <tr>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/git/git-original.svg" width="48" height="48" alt="Git" title="Git"><br><sub><b>Git</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/github/github-original.svg#gh-light-mode-only" width="48" height="48" alt="GitHub" title="GitHub"><img src="https://cdn.simpleicons.org/github/white#gh-dark-mode-only" width="48" height="48" alt="GitHub" title="GitHub"><br><sub><b>GitHub</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/visualstudio/visualstudio-original.svg" width="48" height="48" alt="Visual Studio" title="Visual Studio"><br><sub><b>Visual Studio</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" title="Visual Studio Code"><br><sub><b>VS Code</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="SSMS" title="SQL Server Management Studio"><br><sub><b>SSMS</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/sqlite/sqlite-original.svg" width="48" height="48" alt="DB Browser" title="DB Browser for SQLite"><br><sub><b>DB Browser</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.simpleicons.org/xampp/FB7A24" width="48" height="48" alt="XAMPP" title="XAMPP"><br><sub><b>XAMPP</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/swagger/swagger-original.svg" width="48" height="48" alt="Swagger" title="Swagger"><br><sub><b>Swagger</b></sub></td>
+    <td align="center" width="88"><img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude" title="Claude (AI-assisted development)"><br><sub><b>Claude</b></sub></td>
+  </tr>
+</table>
